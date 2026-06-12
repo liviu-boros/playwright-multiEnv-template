@@ -1,0 +1,27 @@
+{
+  "name": "playwright-multienv-example",
+  "version": "1.0.0",
+  "description": "Multi-environment Playwright test suite for IKEA regional websites",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "npx playwright test",
+    "test:clear": "cross-env CLEAR_AUTH=true npx playwright test",
+    "test:us": "npx playwright test --project=us_env",
+    "test:uk": "npx playwright test --project=uk_env",
+    "test:spain": "npx playwright test --project=spain_env",
+    "test:germany": "npx playwright test --project=germany_env",
+    "report": "npx playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2",
+    "cross-env": "^10.1.0",
+    "typescript": "^6.0.3"
+  }
+}

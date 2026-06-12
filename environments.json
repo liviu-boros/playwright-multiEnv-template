@@ -1,0 +1,30 @@
+{
+  "us_env": {
+    "name": "United States (Global)",
+    "baseUrl": "https://www.ikea.com/us/en/",
+    "locale": "en-US",
+    "timezone": "America/New_York",
+    "geolocation": { "latitude": 40.7128, "longitude": -74.0060 }
+  },
+  "uk_env": {
+    "name": "United Kingdom",
+    "baseUrl": "https://www.ikea.com/gb/en/",
+    "locale": "en-GB",
+    "timezone": "Europe/London",
+    "geolocation": { "latitude": 51.5074, "longitude": -0.1278 }
+  },
+  "spain_env": {
+    "name": "Spain",
+    "baseUrl": "https://www.ikea.com/es/es/",
+    "locale": "es-ES",
+    "timezone": "Europe/Madrid",
+    "geolocation": { "latitude": 40.4168, "longitude": -3.7038 }
+  },
+  "germany_env": {
+    "name": "Germany",
+    "baseUrl": "https://www.ikea.com/de/de/",
+    "locale": "de-DE",
+    "timezone": "Europe/Berlin",
+    "geolocation": { "latitude": 52.5200, "longitude": 13.4050 }
+  }
+}
